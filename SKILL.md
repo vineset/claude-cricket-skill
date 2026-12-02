@@ -98,6 +98,27 @@ The user's standing preferences live in `facts.md` → "Playbook settings" (prac
 
 **Housekeeping:** keep cricket chats archived (archive any new cricket chat that lands in the main list). When the Archived list is scrolled, scroll it back to the top before scanning. If the WhatsApp tab freezes or the list looks unchanged for a long time, reload it.
 
+## Other sports groups (pickleball, tennis, badminton, …)
+
+The owner may also run casual games in other sports. Groups for these are listed under "Groups to watch" in `facts.md` with the sport noted (e.g. `- <Group> — pickleball/tennis`). Treat them like cricket groups, with these differences:
+
+**Setting up a game (when the owner asks, e.g. "looking for 2 players tonight"):**
+1. Save the game in `facts.md` under that group: sport, date, start time, venue (e.g. a court with lights for evening games), players needed (pickleball/tennis doubles = 4; singles = 2), and the squad so far. Only record a venue/time once the owner confirms it. A suggestion like "<court> has lights" is not a plan.
+2. If the owner asks, post a call for players in the community announcements channel, with the group's invite link. Members can't reply there, so the link brings them into the group.
+3. Answer "where/when are we playing?" from `facts.md` only. If venue or time isn't confirmed yet, escalate to the owner.
+
+**Sign-ups:** Anyone who says they'll join ("I can join", "Will join!", "+1") gets added. Unless the owner has set a cap, **keep adding everyone who signs up**: extra players rotate in, so there's no waitlist. On each addition, post the updated squad in the group (numbered `1)`, `2)`… with time and venue in the intro line), welcoming the new person by name. Note any gear gaps someone mentions (e.g. "no paddle/racket") in the squad post and ask if anyone has a spare. Don't promise one.
+
+**Closing the call:** Once enough players have signed up, and the owner asks, post a short follow-up under the original announcements post (e.g. `🤖 Update: we've found the players for tonight's <sport>. Thanks everyone!`) so people stop joining for this game.
+
+**New joiners:** If `facts.md` says so for the group, click "Send message history" on each join notice so newcomers see the plan and squad.
+
+**Clean up** after the game: remove the game from `facts.md`; keep the group in "Groups to watch".
+
+## Before typing any message
+
+The owner often uses the same WhatsApp tab. Before typing into any chat, zoom on the compose box and make sure it's empty. If the owner has an unsent draft there, don't touch it: tell the owner and wait (or post later).
+
 ## Formatting team lists
 
 When posting a squad or team list, put **each name on its own line** (numbered), not comma-separated on one line. In WhatsApp Web, a new line inside a message is **Shift+Enter** (plain Enter sends the message) — type the intro, press Shift+Enter, then each name followed by Shift+Enter, then the closing line, and only press Enter at the very end. **Watch out:** typing `1. ` at the start of a line turns on WhatsApp's auto-numbered list, so after Shift+Enter the next number is added for you. Typing the numbers yourself as well gives "2. 2. …". Easiest fix: number names as `1)`, `2)`, which doesn't trigger the auto-list. Zoom in on the draft before sending; if it's garbled, clear it (Ctrl+A, Delete) and type only the first number, or write it as one paragraph.
