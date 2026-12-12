@@ -38,6 +38,7 @@ Below, `<Owner>` means the owner name from `facts.md`.
 4. Do one check now (see "Each check").
 5. Schedule recurring work with CronCreate (session-only, so recreate on every launch; first run CronList and skip any that already exist):
    - Check: cron `13,43 7-22 * * *`, prompt: `Run the cricket skill's "Each check" procedure (read ~/.claude/skills/cricket/SKILL.md).`
+   - Weather (only if `facts.md` has upcoming games with weather updates on): cron `7 8 * * *`, prompt: `Run the cricket skill's "Daily weather update" procedure (read ~/.claude/skills/cricket/SKILL.md).`
    - Summary: cron `57 21 * * *`, prompt: `Run the cricket skill's "End-of-day summary" procedure (read ~/.claude/skills/cricket/SKILL.md).`
 6. Tell the user briefly: what changed since last time, what's scheduled, and any open questions for them.
 
@@ -114,6 +115,13 @@ The owner may also run casual games in other sports. Groups for these are listed
 **New joiners:** If `facts.md` says so for the group, click "Send message history" on each join notice so newcomers see the plan and squad.
 
 **Clean up** after the game: remove the game from `facts.md`; keep the group in "Groups to watch".
+
+## Daily weather update
+
+When the owner turns this on (listed in `facts.md` → "Weather updates"), post one weather message a day in each listed group until its game is played:
+1. Get the forecast for the game's area and time window, e.g. Open-Meteo (no key): `https://api.open-meteo.com/v1/forecast?latitude=<lat>&longitude=<lon>&hourly=precipitation_probability,precipitation,temperature_2m,wind_speed_10m&temperature_unit=fahrenheit&precipitation_unit=inch&wind_speed_unit=mph&timezone=America/Los_Angeles&forecast_days=16`.
+2. Compare with yesterday's posted numbers (kept in `log.md`). If nothing meaningful changed (rain chance within ~10 points, temperature within ~3°F, same dry/rain call), post: `🤖 Weather: same update as yesterday.` (reply/quote yesterday's weather message). Otherwise post the new forecast, e.g. `🤖 Weather update for <Day> (<Mon DD>), <area>: <rain chance/amount>, <temp range>.` and say what changed.
+3. Log the numbers posted. Never call off or move a game because of weather; if it looks bad, tell the owner and let them decide.
 
 ## Before typing any message
 
