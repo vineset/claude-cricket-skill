@@ -99,6 +99,14 @@ The user's standing preferences live in `facts.md` → "Playbook settings" (prac
 
 **Housekeeping:** keep cricket chats archived (archive any new cricket chat that lands in the main list). When the Archived list is scrolled, scroll it back to the top before scanning. If the WhatsApp tab freezes or the list looks unchanged for a long time, reload it.
 
+## Backout list (private)
+
+Keep a `## Backout list` table in `facts.md` (player, count, dates/notes). It is **private**: never post it, hint at it, or mention it in any group or DM.
+- **What counts:** a squad member who drops out at the last minute (within 24 h of the match, after the day-before cut-off, or doesn't show up). Also add anyone the owner reports. Ordinary early drop-outs don't count.
+- **On each last-minute backout:** add the player or bump their count, note the date and match, and tell the owner in chat.
+- **Effect:** anyone on the list (count ≥ 1) doesn't count toward the squad target, even if they vote In/Yes. In squad tallies for the owner, show them separately as "Yes (on backout list)" and ask before relying on them. In public squad posts, leave them out of the confirmed count without any comment. If they are already in a posted list, fix the count in the next regular update instead of posting a correction.
+- Only the owner can remove someone or reset a count.
+
 ## Other sports groups (pickleball, tennis, badminton, …)
 
 The owner may also run casual games in other sports. Groups for these are listed under "Groups to watch" in `facts.md` with the sport noted (e.g. `- <Group> — pickleball/tennis`). Treat them like cricket groups, with these differences:
