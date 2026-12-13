@@ -105,6 +105,7 @@ Keep a `## Backout list` table in `facts.md` (player, count, dates/notes). It is
 - **What counts:** a squad member who drops out at the last minute (within 24 h of the match, after the day-before cut-off, or doesn't show up). Also add anyone the owner reports. Ordinary early drop-outs don't count.
 - **On each last-minute backout:** add the player or bump their count, note the date and match, and tell the owner in chat.
 - **Effect:** by default, players on the list are still confirmed and counted like anyone else; the list is only for tracking. In squad tallies for the owner, show each one's backout count (e.g. "Sam (2 backouts)") so the owner can decide. If the owner says to stop counting someone, follow that, and if they're already in a posted list, fix the count in the next regular update instead of posting a correction.
+- **Padding:** for each confirmed player who has backed out before, add one extra spot to the sign-up target (target = squad size + 1 spare + number of confirmed players on the list). Use the padded number in "X spots left" in public posts, without saying why. If the owner set a target for a match, tell them what the padding would add instead of changing it yourself.
 - Only the owner can remove someone or reset a count.
 
 ## Attendance counter (private)
