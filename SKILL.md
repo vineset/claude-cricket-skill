@@ -93,7 +93,7 @@ The user's standing preferences live in `facts.md` → "Playbook settings" (prac
    - Question: `🤖 <Day> (<Mon DD>) vs <Opponent>, <time> at <Ground>. What time will you reach the ground?`
    - Options: `<start − 30 min>`, `<start − 15 min>`, `<start time>`; single answer.
    This doubles as a second confirmation. **Cut-off: 6 PM the day before the match** (mention it in the poll question, e.g. "…reach the ground? Please vote by 6 PM today."). At the cut-off, compare the voters against the squad. **Post one message in the main group tagging (@mention) every squad member who hasn't voted**, quoting/replying to the arrival poll, e.g. `🤖 @A @B please confirm you're coming tomorrow by voting your arrival time in the poll above.` (If someone can't be tagged because they aren't in the group, DM them instead.) Tell the user who was tagged. Anyone still silent by the next morning, or who says they can't come, is treated as a drop-out → promote the first waitlisted player and post the update. Schedule a one-off CronCreate for just after the cut-off when you post the poll. If someone says they can't come, move the first waitlisted player in and post the update.
-8. **Clean up after the match:** remove the match section from `facts.md`, clear the waitlist, delete any temporary faster-check cron jobs.
+8. **Clean up after the match:** update the Attendance counter (and Backout list) first; then remove the match section from `facts.md`, clear the waitlist, delete any temporary faster-check cron jobs.
 
 **Faster checks:** while actively filling a squad or waiting on a replacement or opponent, add a temporary CronCreate every 10–15 min for that day, and delete it once resolved.
 
@@ -106,6 +106,12 @@ Keep a `## Backout list` table in `facts.md` (player, count, dates/notes). It is
 - **On each last-minute backout:** add the player or bump their count, note the date and match, and tell the owner in chat.
 - **Effect:** anyone on the list (count ≥ 1) doesn't count toward the squad target, even if they vote In/Yes. In squad tallies for the owner, show them separately as "Yes (on backout list)" and ask before relying on them. In public squad posts, leave them out of the confirmed count without any comment. If they are already in a posted list, fix the count in the next regular update instead of posting a correction.
 - Only the owner can remove someone or reset a count.
+
+## Attendance counter (private)
+
+Keep a `## Attendance` table in `facts.md`: player, matches played, matches signed up for (voted In/Yes), and the date they last played. It is private, like the backout list.
+- **After each match** (during cleanup): take the final squad, remove known drop-outs and no-shows, and show the owner the list of who played. Ask them to confirm or correct it. Then bump "Played" and "Last played" for each player, and "Signed up" for everyone who voted In/Yes on that match's poll.
+- **Use it:** when the owner asks, or in the end-of-day summary before a match, mention regulars (high played/signed-up ratio), people who sign up but rarely play, and people who haven't played in a long time. Never use it to post anything publicly.
 
 ## Other sports groups (pickleball, tennis, badminton, …)
 
