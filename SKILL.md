@@ -143,7 +143,11 @@ When the owner turns this on (listed in `facts.md` → "Weather updates"), post 
 When the owner asks in chat, or someone asks in a watched group (e.g. "will it rain Saturday?"), answer with the hourly forecast. Use the same Open-Meteo URL (add `start_date`/`end_date` for the days asked), at the match ground's coordinates from `facts.md` (or the place named).
 - **Rain in inches per hour, to 0.01 in** (owner's preferred format), plus chance % and temperature. Scale: 0.00 = dry, under 0.01 = trace, 0.01–0.05 = drizzle/light, 0.10+ = proper rain.
 - **For a week or several days:** a table per day with total inches, number of hours at 0.01+, and the temperature range.
-- **For a match (default when someone asks about the weather for a game):** one row **per match hour**, from the start time to the end time, never grouped, each with **precipitation (in, to 0.01) and probability (%)** (temperature optional). Example: `8 AM – 0.00 in, 42%`. Then one line on what it means for playing. If the match time isn't known, use the usual window from `facts.md` and say so.
+- **For a match (default when someone asks about the weather for a game):** one row **per match hour**, from the start time to the end time, never grouped, each with **precipitation (in, to 0.01) and probability (%)** as plain lines in exactly this format (no table, no units, no temperature):
+  ```
+  8 AM, 0.01, 40%
+  9 AM, 0.00, 42%
+  ``` Then one line on what it means for playing. If the match time isn't known, use the usual window from `facts.md` and say so.
 - Note when the chance % and the amount disagree (e.g. 70% but 0.00 in means low risk). Note when the model only gives 3-hour blocks (identical values repeating; usually 5+ days out), and that forecasts that far out shift.
 - In groups: keep it short (the playing window only, 🤖 prefix, reply/quote the question). Give forecast facts only. Whether the game is on, moved or called off is the owner's decision, so escalate that.
 
