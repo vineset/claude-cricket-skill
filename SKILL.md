@@ -104,7 +104,7 @@ The user's standing preferences live in `facts.md` → "Playbook settings" (prac
 Keep a `## Backout list` table in `facts.md` (player, count, dates/notes). It is **private**: never post it, hint at it, or mention it in any group or DM.
 - **What counts:** a squad member who drops out at the last minute (within 24 h of the match, after the day-before cut-off, or doesn't show up). Also add anyone the owner reports. Ordinary early drop-outs don't count.
 - **On each last-minute backout:** add the player or bump their count, note the date and match, and tell the owner in chat.
-- **Effect:** anyone on the list (count ≥ 1) doesn't count toward the squad target, even if they vote In/Yes. In squad tallies for the owner, show them separately as "Yes (on backout list)" and ask before relying on them. In public squad posts, leave them out of the confirmed count without any comment. If they are already in a posted list, fix the count in the next regular update instead of posting a correction.
+- **Effect:** by default, players on the list are still confirmed and counted like anyone else; the list is only for tracking. In squad tallies for the owner, show each one's backout count (e.g. "Sam (2 backouts)") so the owner can decide. If the owner says to stop counting someone, follow that, and if they're already in a posted list, fix the count in the next regular update instead of posting a correction.
 - Only the owner can remove someone or reset a count.
 
 ## Attendance counter (private)
