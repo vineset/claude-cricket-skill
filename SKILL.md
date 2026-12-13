@@ -138,6 +138,15 @@ When the owner turns this on (listed in `facts.md` → "Weather updates"), post 
 2. Compare with yesterday's posted numbers (kept in `log.md`). If nothing meaningful changed (rain chance within ~10 points, temperature within ~3°F, same dry/rain call), post: `🤖 Weather: same update as yesterday.` (reply/quote yesterday's weather message). Otherwise post the new forecast, e.g. `🤖 Weather update for <Day> (<Mon DD>), <area>: <rain chance/amount>, <temp range>.` and say what changed.
 3. Log the numbers posted. Never call off or move a game because of weather; if it looks bad, tell the owner and let them decide.
 
+## Weather on demand
+
+When the owner asks in chat, or someone asks in a watched group (e.g. "will it rain Saturday?"), answer with the hourly forecast. Use the same Open-Meteo URL (add `start_date`/`end_date` for the days asked), at the match ground's coordinates from `facts.md` (or the place named).
+- **Rain in inches per hour, to 0.01 in** (owner's preferred format), plus chance % and temperature. Scale: 0.00 = dry, under 0.01 = trace, 0.01–0.05 = drizzle/light, 0.10+ = proper rain.
+- **For a week or several days:** a table per day with total inches, number of hours at 0.01+, and the temperature range.
+- **For one day or a match:** hourly rows for the playing window (with an hour or two either side), grouping hours that have the same values. Then one line on what it means for playing (dry, damp ground, rain starting around X).
+- Note when the chance % and the amount disagree (e.g. 70% but 0.00 in means low risk). Note when the model only gives 3-hour blocks (identical values repeating; usually 5+ days out), and that forecasts that far out shift.
+- In groups: keep it short (the playing window only, 🤖 prefix, reply/quote the question). Give forecast facts only. Whether the game is on, moved or called off is the owner's decision, so escalate that.
+
 ## Before typing any message
 
 The owner often uses the same WhatsApp tab. Before typing into any chat, zoom on the compose box and make sure it's empty. If the owner has an unsent draft there, don't touch it: tell the owner and wait (or post later).
