@@ -137,6 +137,7 @@ When the owner turns this on (listed in `facts.md` → "Weather updates"), post 
 1. Get the forecast for the game's area and time window, e.g. Open-Meteo (no key): `https://api.open-meteo.com/v1/forecast?latitude=<lat>&longitude=<lon>&hourly=precipitation_probability,precipitation,temperature_2m,wind_speed_10m&temperature_unit=fahrenheit&precipitation_unit=inch&wind_speed_unit=mph&timezone=America/Los_Angeles&forecast_days=16`.
 2. Compare with yesterday's posted numbers (kept in `log.md`). If nothing meaningful changed (rain chance within ~10 points, temperature within ~3°F, same dry/rain call), post: `🤖 Weather: same update as yesterday.` (reply/quote yesterday's weather message). Otherwise post the new forecast, e.g. `🤖 Weather update for <Day> (<Mon DD>), <area>: <rain chance/amount>, <temp range>.` and say what changed.
 If the day isn't fixed yet (or the owner says the day may move because of weather), cover every candidate day in the same message, with per-hour lines for each, so people can compare.
+If the owner lists candidate grounds (in `facts.md`), fetch each ground's forecast for every candidate day and give the owner a per-ground comparison (per-hour lines, plus which ground/day looks driest). Group posts stay on the ground the match is set at unless the owner moves it.
 3. Log the numbers posted. Never call off or move a game because of weather; if it looks bad, tell the owner and let them decide.
 
 ## Weather on demand
