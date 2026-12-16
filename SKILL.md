@@ -133,6 +133,8 @@ The owner may also run casual games in other sports. Groups for these are listed
 
 ## Daily weather update
 
+If `facts.md` says the owner wants weather in chat only, skip the group posts: give the owner the update in chat (same numbers, per-hour lines) and log it.
+
 When the owner turns this on (listed in `facts.md` → "Weather updates"), post one weather message a day in each listed group until its game is played:
 1. Get the forecast for the game's area and time window, e.g. Open-Meteo (no key): `https://api.open-meteo.com/v1/forecast?latitude=<lat>&longitude=<lon>&hourly=precipitation_probability,precipitation,temperature_2m,wind_speed_10m&temperature_unit=fahrenheit&precipitation_unit=inch&wind_speed_unit=mph&timezone=America/Los_Angeles&forecast_days=16`.
 2. Compare with yesterday's posted numbers (kept in `log.md`). If nothing meaningful changed (rain chance within ~10 points, temperature within ~3°F, same dry/rain call), post: `🤖 Weather: same update as yesterday.` (reply/quote yesterday's weather message). Otherwise post the new forecast, e.g. `🤖 Weather update for <Day> (<Mon DD>), <area>: <rain chance/amount>, <temp range>.` and say what changed.
